@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T09:33:08.927Z",
+  "generatedAt": "2026-12-01T18:39:19.709Z",
   "categories": [
     {
       "id": "1cQxgCwTrHnqfMggWvP05UccyAcXwDf-o",
@@ -2698,6 +2698,29 @@
       "surface": null,
       "gpxFile": "2026-11-25-gravelova-sroda-132-interstellar.gpx",
       "gpxOriginalName": "2026/11/25 - GraveLova Środa #132 - Interstellar.gpx"
+    },
+    {
+      "id": "2026-12-02-gravelova-sroda-133-szklana-pu-apka",
+      "categoryId": "1PIjic8BxUFUnJ75fOkJiU2Okr-B8uPmd",
+      "title": "GraveLova Środa #133 - Szklana pułapka",
+      "date": "2026-12-02",
+      "distanceKm": 39.6,
+      "ascentM": 53,
+      "descentM": 53,
+      "durationMin": 89.54065,
+      "start": [
+        17.932709,
+        50.704959
+      ],
+      "bbox": [
+        17.872198,
+        50.704777,
+        18.001148,
+        50.800998
+      ],
+      "surface": null,
+      "gpxFile": "2026-12-02-gravelova-sroda-133-szklana-pu-apka.gpx",
+      "gpxOriginalName": "2026/12/02 - GraveLova Środa #133 - Szklana pułapka.gpx"
     },
     {
       "id": "2106-06-17-gravelova-sroda-109-wzgorza-maja-oczy",
