@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:55:43.519Z",
+  "generatedAt": "2026-12-18T19:29:08.288Z",
   "categories": [
     {
       "id": "1cQxgCwTrHnqfMggWvP05UccyAcXwDf-o",
@@ -4180,6 +4180,29 @@
       "surface": null,
       "gpxFile": "ustawka-31-duze-petla-ma-a-czarna.gpx",
       "gpxOriginalName": "Ustawka #31 - Duże pętla, mała czarna.gpx"
+    },
+    {
+      "id": "ustawka-32-noworoczna-anka",
+      "categoryId": "1gwO4p44sJQfSHlCSowiaBtrkt-ulLby5",
+      "title": "Ustawka #32 - Noworoczna Anka",
+      "date": null,
+      "distanceKm": 100.7,
+      "ascentM": 437,
+      "descentM": 438,
+      "durationMin": 404.001,
+      "start": [
+        17.909384,
+        50.655891
+      ],
+      "bbox": [
+        17.861192,
+        50.456484,
+        18.17481,
+        50.659568
+      ],
+      "surface": null,
+      "gpxFile": "ustawka-32-noworoczna-anka.gpx",
+      "gpxOriginalName": "Ustawka #32 - Noworoczna Anka.gpx"
     },
     {
       "id": "ustawka-4-runda-spadajacych-lisci",
