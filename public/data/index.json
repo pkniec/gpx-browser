@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:29:08.288Z",
+  "generatedAt": "2026-12-23T18:40:02.793Z",
   "categories": [
     {
       "id": "1cQxgCwTrHnqfMggWvP05UccyAcXwDf-o",
@@ -2721,6 +2721,29 @@
       "surface": null,
       "gpxFile": "2026-12-02-gravelova-sroda-133-szklana-pu-apka.gpx",
       "gpxOriginalName": "2026/12/16 - GraveLova Środa #133 - Szklana pułapka.gpx"
+    },
+    {
+      "id": "2026-12-23-gravelova-sroda-134-kevin-sam-w-domu",
+      "categoryId": "1PIjic8BxUFUnJ75fOkJiU2Okr-B8uPmd",
+      "title": "GraveLova Środa #134 - Kevin sam w domu",
+      "date": "2026-12-23",
+      "distanceKm": 40.5,
+      "ascentM": 78,
+      "descentM": 78,
+      "durationMin": 93.73983333333334,
+      "start": [
+        17.990076,
+        50.629344
+      ],
+      "bbox": [
+        17.970544,
+        50.556749,
+        18.137391,
+        50.664162
+      ],
+      "surface": null,
+      "gpxFile": "2026-12-23-gravelova-sroda-134-kevin-sam-w-domu.gpx",
+      "gpxOriginalName": "2026/12/23 - GraveLova Środa #134 - Kevin sam w domu.gpx"
     },
     {
       "id": "2106-06-17-gravelova-sroda-109-wzgorza-maja-oczy",
